@@ -19,3 +19,5 @@ Yes I play Blue Lock: Rival on Roblox, got problem with that?
 I might work on other website my sister ask me too.
 
 <a href="https://kazutoprozz.atabook.org/">Kazuto's Atabook</a>
+
+<a href="https://www.roblox.com/users/4156431855/profile">Roblox Profile</a>
