@@ -17,3 +17,5 @@ First of all, I'm a boy 💀 and I prefer anime over anything.
 Yes I play Blue Lock: Rival on Roblox, got problem with that?
 
 I might work on other website my sister ask me too.
+
+<a href="https://kazutoprozz.atabook.org/">Kazuto's Atabook</a>
