@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hola
 
-<!--
-**KazutoProzz/KazutoProzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I don't know much about GitHub because my sister introduced this website to me.
 
-Here are some ideas to get you started:
+So, hello or hola I'm Kazuto. Call me that, not otherwise.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm always active in Roblox, my user is BaconNoob123Here.
+
+Judge me and I'll judge you 10x worse.
+
+I don't like Pony Town game that much because it's ridiculous, surprised how my sister never gets sick of it.
+
+She said C+H freely, so I guess C+H me on Pony Town freely too?
+
+First of all, I'm a boy 💀 and I prefer anime over anything.
+
+Yes I play Blue Lock: Rival on Roblox, got problem with that?
+
+I might work on other website my sister ask me too.
